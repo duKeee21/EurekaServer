@@ -24,6 +24,8 @@ ext {
 dependencies {
 	implementation 'org.springframework.cloud:spring-cloud-starter-netflix-eureka-server'
 	testImplementation 'org.springframework.boot:spring-boot-starter-test'
+	implementation 'com.google.guava:guava:33.2.1-jre'
+	implementation 'com.google.guava:failureaccess:1.0.2'
 }
 
 dependencyManagement {
